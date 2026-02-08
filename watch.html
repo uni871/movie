@@ -1,0 +1,16 @@
+<iframe id="player"></iframe>
+<h2 id="title"></h2>
+<p id="channel"></p>
+<button onclick="subscribe()">チャンネル登録</button>
+
+<h3>コメント</h3>
+<input id="comment">
+<button onclick="postComment()">送信</button>
+<div id="comments"></div>
+
+<script src="main.js"></script>
+<script>
+  showUser();
+  loadVideo();
+  loadComments();
+</script>
